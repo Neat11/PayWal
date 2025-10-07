@@ -1,6 +1,8 @@
 .dashboard {
-  background-color: #121212;
-  min-height: 100vh;
+  background-image: url('D:\visual studio\PayWal\frontend\public\background.webp');
+background-size: 100%;
+background-repeat: no-repeat;  
+  height: fit-content;
   color: white;
   padding: 60px;
   text-align: center;

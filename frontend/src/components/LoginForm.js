@@ -33,12 +33,14 @@ function LoginForm() {
   };
 
   return (
+    <div className='login-background'>
     <form className="login-form" onSubmit={handleSubmit}>
       <h2>Login</h2>
       <input name="username" placeholder="Username" onChange={handleChange} required />
       <input name="password" type="password" placeholder="Password" onChange={handleChange} required />
       <button type="submit">Login</button>
     </form>
+    </div>
   );
 }
 

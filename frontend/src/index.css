@@ -5,7 +5,9 @@ code {
 body, html {
   margin: 0;
   padding: 0;
-  background-color: #121212;
+  background-image: url('D:\visual studio\PayWal\frontend\public\background.webp');
+background-size: 100%;
+background-repeat: no-repeat;
   color: white;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }

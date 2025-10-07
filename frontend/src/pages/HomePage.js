@@ -7,7 +7,7 @@ function HomePage() {
 
   return (
     <div className="home-container">
-      <h1>Welcome to AurumPay</h1>
+      <h1>Welcome to PayWall</h1>
 
       <div className="home-buttons">
         <button onClick={() => navigate('/login')}>Login</button>
@@ -17,7 +17,7 @@ function HomePage() {
       <div className="about-section">
         <h2>About the Project</h2>
         <p>
-          AurumPay is a secure digital wallet system allowing users to <strong>deposit, withdraw, and transfer</strong> funds in four supported currencies: <strong>VCASH, VINR, VUSD, and VLESS</strong>. All amounts are converted to VCASH before processing.
+          PayWall is a secure digital wallet system allowing users to <strong>deposit, withdraw, and transfer</strong> funds in four supported currencies: <strong>VCASH, VINR, VUSD, and VLESS</strong>. All amounts are converted to VCASH before processing.
         </p>
         <p>
           <strong>Currency Values:</strong><br />

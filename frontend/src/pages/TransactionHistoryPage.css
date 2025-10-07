@@ -1,7 +1,9 @@
 .txn-container {
-  background-color: #121212;
+  background-image: url('D:\visual studio\PayWal\frontend\public\background.webp');
+background-size: 100%;
+background-repeat: no-repeat;  
   color: white;
-  min-height: 100vh;
+  height: fit-content;
   padding: 50px;
   text-align: center;
 }

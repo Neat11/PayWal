@@ -58,11 +58,13 @@ function UserDashboard() {
         </div>
         <div className="info-row">
           <span className="label">Account Number:</span>
-          <span className="value">{showDetails ? user.account_number : '●●●'}</span>
+          <span onMouseEnter={() => setShowDetails(true)}
+            onMouseLeave={() => setShowDetails(false)} className="value">{showDetails ? user.account_number : '●●●'}</span>
         </div>
         <div className="info-row">
           <span className="label">IFSC:</span>
-          <span className="value">{showDetails ? user.ifsc : '●●●'}</span>
+          <span className="value" onMouseEnter={() => setShowDetails(true)}
+            onMouseLeave={() => setShowDetails(false)}>{showDetails ? user.ifsc : '●●●'}</span>
         </div>
       </div>
 

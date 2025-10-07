@@ -1,24 +1,35 @@
 .login-form {
   max-width: 400px;
   margin: 100px auto;
-  background: #121212;
+  background: #e7dddd7c;
+  backdrop-filter: blur(10px);
   padding: 30px;
   border-radius: 10px;
   box-shadow: 0 0 15px #DAA52088;
   color: #fff;
 }
 
+.login-background {
+  background-image: url('D:\visual studio\PayWal\frontend\public\background.webp');
+  background-size: cover;
+  background-repeat: no-repeat;  
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .login-form h2 {
-  color: #DAA520;
+  color: #1a1a1a;
   margin-bottom: 20px;
 }
 
 .login-form input {
-  width: 100%;
+  width: stretch;
   padding: 12px;
   margin-bottom: 15px;
   border: 1px solid #DAA520;
-  background: #1a1a1a;
+  background: #1a1a1a70;
   color: #fff;
   border-radius: 5px;
 }

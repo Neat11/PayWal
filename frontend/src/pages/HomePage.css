@@ -1,9 +1,13 @@
 .home-container {
   text-align: center;
   padding: 100px;
-  background-color: #121212;
-  min-height: 100vh;
-  color: #DAA520;
+  background-image: url('D:\visual studio\PayWal\frontend\public\background.webp');
+background-size: cover;
+background-repeat: no-repeat;  
+background-position: center;
+background-attachment: fixed;
+  height: fit-content;
+  color: #1a1a1a;
 }
 
 .home-buttons {
@@ -30,7 +34,8 @@
 }
 
 .about-section {
-  background-color: #1a1a1a;
+  background: #e7dddd7c;
+  backdrop-filter: blur(10px);
   margin-top: 60px;
   padding: 30px;
   border-radius: 12px;
@@ -43,7 +48,7 @@
 }
 
 .about-section h2 {
-  color: #DAA520;
+  color: #1a1a1a;
   margin-bottom: 20px;
 }
 

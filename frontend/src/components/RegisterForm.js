@@ -37,6 +37,7 @@ function RegisterForm() {
   };
 
   return (
+    <div className="register-background">
     <form className="register-form" onSubmit={handleSubmit}>
       <h2>Create an Account</h2>
       <input name="name" placeholder="Full Name" onChange={handleChange} required />
@@ -46,6 +47,7 @@ function RegisterForm() {
       <input name="password" placeholder="Password" type="password" onChange={handleChange} required />
       <button type="submit">Register</button>
     </form>
+    </div>
   );
 }
 
